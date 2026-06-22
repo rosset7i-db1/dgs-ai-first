@@ -1,0 +1,18 @@
+[A] LISTAGEM docs/novatech
+
+Directory: C:\workspace\Prática 1\exercicios\desenvolvedor\2.1\docs\novatech
+- POL-001-politica-devolucao.md
+
+[A2] LEITURA documento (Get-Content)
+# POL-001 - Politica de Devolucao (Extrato)
+## 3.2 Excecoes ao prazo geral
+As seguintes categorias de carga NAO sao elegiveis para devolucao pelo processo padrao:
+- Cargas perigosas classificadas nas classes 1 a 6 da ANTT.
+Para essas categorias, o cliente deve entrar em contato com Gestao de Riscos (ramal 4500).
+
+[B] RECUPERACAO chunk por pergunta
+Pergunta consultada: Frete para 600kg para Manaus?
+Match encontrado em: data/retrieval-corpus/chunks-reference.md
+
+[C] HISTORICO git local
+f5b812e (HEAD -> cenario-2, origin/main, main) branch main

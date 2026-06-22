@@ -1,0 +1,18 @@
+[CHECK] node
+v22.22.2
+
+[CHECK] npx
+10.9.7
+
+[CHECK] uvx
+Nao encontrado no ambiente.
+
+[CHECK] @modelcontextprotocol/server-filesystem
+Resolvido via npx.
+
+[CHECK] @modelcontextprotocol/server-git
+Pacote nao encontrado no npm sob esse nome.
+
+Impacto
+- Leitura de docs/corpus e operacoes git locais foram comprovadas via comandos locais.
+- Inicializacao de todos os servers MCP no padrao de referencia depende de ajustar o server git/local runtime.
