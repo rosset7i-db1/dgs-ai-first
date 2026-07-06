@@ -1,0 +1,17 @@
+{
+  "name": "novatech-response-validator",
+  "version": "1.0.0",
+  "description": "Harness de código: structured output + guardrails determinísticos (Exercício 3.1)",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "pino": "^9.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
